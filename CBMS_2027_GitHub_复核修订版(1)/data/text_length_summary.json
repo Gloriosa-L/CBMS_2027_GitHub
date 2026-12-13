@@ -1,0 +1,65 @@
+{
+  "train": {
+    "records": 43180,
+    "chief_complaint": {
+      "q1_median_q3": [
+        10.0,
+        13.0,
+        16.0
+      ],
+      "empty_fields": 14,
+      "fields_truncated_at_result_marker": 1
+    },
+    "hpi": {
+      "q1_median_q3": [
+        133.0,
+        171.0,
+        244.0
+      ],
+      "empty_fields": 0,
+      "fields_truncated_at_result_marker": 6708
+    }
+  },
+  "dev": {
+    "records": 5486,
+    "chief_complaint": {
+      "q1_median_q3": [
+        11.0,
+        13.0,
+        16.0
+      ],
+      "empty_fields": 3,
+      "fields_truncated_at_result_marker": 0
+    },
+    "hpi": {
+      "q1_median_q3": [
+        133.0,
+        174.0,
+        254.0
+      ],
+      "empty_fields": 0,
+      "fields_truncated_at_result_marker": 922
+    }
+  },
+  "test": {
+    "records": 5486,
+    "chief_complaint": {
+      "q1_median_q3": [
+        11.0,
+        13.0,
+        16.0
+      ],
+      "empty_fields": 2,
+      "fields_truncated_at_result_marker": 0
+    },
+    "hpi": {
+      "q1_median_q3": [
+        134.0,
+        173.0,
+        252.0
+      ],
+      "empty_fields": 0,
+      "fields_truncated_at_result_marker": 909
+    }
+  }
+}

@@ -1,0 +1,13 @@
+﻿subset,band,n,base_missing,absent_from_all_source_top5,in_any_source_top5,in_source_top5_but_still_missed,final_rescued_inside_source_top5,final_rescued_outside_source_top5,lost_at_fusion,lost_at_consensus
+official,all,5486,296,135,161,59,102,3,27,3
+official,low,89,30,22,8,5,3,1,2,0
+official,mid,512,115,56,59,25,34,2,6,0
+official,high,4885,151,57,94,29,65,0,19,3
+strict,all,4786,287,129,158,57,101,3,26,3
+strict,low,82,30,22,8,5,3,1,2,0
+strict,mid,477,110,53,57,23,34,2,6,0
+strict,high,4227,147,54,93,29,64,0,18,3
+strict_masked,all,4704,282,126,156,56,100,3,26,3
+strict_masked,low,81,29,21,8,5,3,1,2,0
+strict_masked,mid,463,110,53,57,23,34,2,6,0
+strict_masked,high,4160,143,52,91,28,63,0,18,3

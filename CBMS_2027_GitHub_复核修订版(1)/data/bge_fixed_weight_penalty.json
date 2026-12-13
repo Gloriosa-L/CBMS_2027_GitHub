@@ -1,0 +1,149 @@
+{
+  "source_lock_sha256": "e4ee3715e0f04c1bb31f77340601aa7a454b3c715ae3ed86260d7175896dbdc4",
+  "source_specs": {
+    "single_ordinary": {
+      "weights": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "temperatures": [
+        1.2,
+        0.2,
+        0.85
+      ],
+      "prior": 0.0,
+      "development_net": [
+        0,
+        0,
+        0
+      ]
+    },
+    "single_frequency": {
+      "weights": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "temperatures": [
+        1.2,
+        0.2,
+        0.85
+      ],
+      "prior": 0.08,
+      "development_net": [
+        1,
+        7,
+        -7
+      ]
+    },
+    "three_ordinary": {
+      "weights": [
+        0.55,
+        0.3,
+        0.15
+      ],
+      "temperatures": [
+        1.2,
+        0.2,
+        0.85
+      ],
+      "prior": 0.0,
+      "development_net": [
+        5,
+        29,
+        51
+      ]
+    },
+    "three_frequency": {
+      "weights": [
+        0.4,
+        0.45,
+        0.15
+      ],
+      "temperatures": [
+        1.2,
+        0.2,
+        0.85
+      ],
+      "prior": 0.08,
+      "development_net": [
+        9,
+        35,
+        44
+      ]
+    },
+    "ordinary_same_weights": {
+      "weights": [
+        0.4,
+        0.45,
+        0.15
+      ],
+      "temperatures": [
+        1.2,
+        0.2,
+        0.85
+      ],
+      "prior": 0.0
+    },
+    "frequency_same_weights": {
+      "weights": [
+        0.55,
+        0.3,
+        0.15
+      ],
+      "temperatures": [
+        1.2,
+        0.2,
+        0.85
+      ],
+      "prior": 0.08
+    }
+  },
+  "contrasts": [
+    {
+      "off_arm": "ordinary_same_weights",
+      "on_arm": "three_frequency",
+      "weights": [
+        0.4,
+        0.45,
+        0.15
+      ],
+      "temperatures": [
+        1.2,
+        0.2,
+        0.85
+      ],
+      "lambda": [
+        0.0,
+        0.08
+      ],
+      "base_hits": 5262,
+      "final_hits": 5264,
+      "recovered": 9,
+      "displaced": 7
+    },
+    {
+      "off_arm": "three_ordinary",
+      "on_arm": "frequency_same_weights",
+      "weights": [
+        0.55,
+        0.3,
+        0.15
+      ],
+      "temperatures": [
+        1.2,
+        0.2,
+        0.85
+      ],
+      "lambda": [
+        0.0,
+        0.08
+      ],
+      "base_hits": 5267,
+      "final_hits": 5262,
+      "recovered": 6,
+      "displaced": 11
+    }
+  ]
+}

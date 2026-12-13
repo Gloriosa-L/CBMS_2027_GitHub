@@ -1,0 +1,95 @@
+{
+  "historical_ranking": "legacy_fused_transfer",
+  "effective_ranking": "character SVC only, first historical label fixed, no exchange",
+  "scope": "Retrospective, same benchmark. Equivalence of historical masking remains unverified.",
+  "replay": {
+    "score_file_sha256": "e3b52091cdf3540ac101f266ddb2fa9ca2c0c946aeaeef1457c2563e9702a185",
+    "channels": [
+      "character SVC",
+      "character SGD",
+      "local two-field DCKA"
+    ],
+    "policy": {
+      "weights": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prior": 0.0,
+      "temperatures": [
+        0.2,
+        0.85,
+        0.85
+      ],
+      "selection_frequency_net": [
+        0,
+        0,
+        0
+      ]
+    },
+    "matches_SVC_order": 5486,
+    "matches_transformed_order": 5486
+  },
+  "tcmsd": {
+    "sha256": "2a3e9b034bb395c1283e3ee69c275e1cf6f1c92da83dd97415514d52204e842c",
+    "exchange": {
+      "action": "swap",
+      "vote_limit": 3,
+      "pooling": "any_head",
+      "threshold": -0.04,
+      "heads_outranking_donor": 1,
+      "selection_gained": 51,
+      "selection_lost": 25,
+      "selection_edits": 2026
+    },
+    "legacy_fused_transfer": {
+      "unchanged_first": 5486,
+      "lists_with_membership_changes": 5403,
+      "labels_replaced": 14133,
+      "replacements_0_to_4": [
+        83,
+        697,
+        1756,
+        1876,
+        1074
+      ]
+    },
+    "legacy_direct_consensus": {
+      "unchanged_first": 5486,
+      "lists_with_membership_changes": 2146,
+      "labels_replaced": 2146,
+      "replacements_0_to_4": [
+        3340,
+        2146,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "bge": {
+    "sha256": "4078749f4a4ff3b1d9393d7306f667aa18fd1e3b352b563386e74731f84150dd",
+    "exchange": {
+      "action": "swap",
+      "vote_limit": 5,
+      "pooling": "bge_sgd",
+      "threshold": -0.02,
+      "heads_outranking_donor": 2,
+      "selection_gained": 12,
+      "selection_lost": 6,
+      "selection_edits": 891
+    },
+    "legacy_consensus_transfer": {
+      "unchanged_first": 5486,
+      "lists_with_membership_changes": 1442,
+      "labels_replaced": 1442,
+      "replacements_0_to_4": [
+        4044,
+        1442,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}
