@@ -1,0 +1,7 @@
+encoder,seed,tokens,epochs,batch,accumulation,checkpoint_epoch,weights_encoder,weights_svc,weights_sgd,temperatures_encoder,temperatures_svc,temperatures_sgd,frequency_coefficient,action,vote_limit,pooling,threshold,heads_outranking_donor
+zybert,6791,128,3,4,2,3,0.4,0.45,0.15,1.2,0.2,0.85,0.0,swap,5,bge_sgd,-0.04,2
+macbert,6791,128,3,4,2,3,0.4,0.45,0.15,1.2,0.2,0.85,0.18,swap,5,bge_sgd,0.0,1
+zybert,829,128,3,4,2,3,0.4,0.45,0.15,1.2,0.2,0.85,0.0,swap,5,bge_sgd,-0.04,1
+macbert,829,128,3,4,2,3,0.4,0.45,0.15,1.2,0.2,0.85,0.08,swap,7,bge_sgd,-0.02,1
+zybert,2027,128,3,4,2,3,0.4,0.45,0.15,1.2,0.2,0.85,0.0,swap,7,bge_sgd,-0.04,1
+macbert,2027,128,3,4,2,2,0.4,0.45,0.15,1.2,0.2,0.85,0.08,swap,7,bge_sgd,-0.04,1

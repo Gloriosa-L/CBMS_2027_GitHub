@@ -1,0 +1,13 @@
+encoder,seed,arm,rank1,rank2,rank3,rank4,rank5,outside
+macbert,829,direct,4165,538,251,126,82,324
+macbert,829,with_rear_policy,4165,753,197,100,51,220
+macbert,2027,direct,4119,520,245,119,78,405
+macbert,2027,with_rear_policy,4119,800,185,102,40,240
+macbert,6791,direct,4163,526,236,121,82,358
+macbert,6791,with_rear_policy,4163,760,198,86,62,217
+zybert,829,direct,4188,547,200,126,78,347
+zybert,829,with_rear_policy,4188,738,192,82,66,220
+zybert,2027,direct,4214,509,252,123,66,322
+zybert,2027,with_rear_policy,4214,725,189,89,55,214
+zybert,6791,direct,4109,634,222,105,72,344
+zybert,6791,with_rear_policy,4109,839,176,93,50,219

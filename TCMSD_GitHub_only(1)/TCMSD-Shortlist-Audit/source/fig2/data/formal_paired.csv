@@ -1,0 +1,9 @@
+seed,subset,comparison,group,n,top1_delta_pp,top1_gain,top1_loss,top1_ci_low,top1_ci_high,macro_f1_ci_low,macro_f1_ci_high,top5_delta_pp,top5_gain,top5_loss,top5_ci_low,top5_ci_high
+6791,official,ZY_BERT_repair vs ZY_BERT_all_layers,all,5486,0.0,0,0,0.0,0.0,0.0,0.0,2.278527160043753,147,22,1.8210453394994959,2.7356234652826785
+6791,official,ZY_BERT_repair vs ZY_BERT_all_layers,low,89,0.0,0,0,0.0,0.0,,,12.359550561797755,12,1,5.555555555555555,20.224719101123593
+6791,official,ZY_BERT_repair vs ZY_BERT_all_layers,mid,512,0.0,0,0,0.0,0.0,,,8.0078125,49,8,5.283757338551859,10.927372685185183
+6791,official,ZY_BERT_repair vs ZY_BERT_all_layers,high,4885,0.0,0,0,0.0,0.0,,,1.4943705220061498,86,13,1.0946438621881847,1.9002230194961018
+6791,official,MacBERT_repair vs MacBERT_direct,all,5486,0.0,0,0,0.0,0.0,0.0,0.0,2.570178636529341,167,26,2.1009281318244986,3.063835688601724
+6791,official,MacBERT_repair vs MacBERT_direct,low,89,0.0,0,0,0.0,0.0,,,28.089887640449433,25,0,19.101123595505616,38.0734211545912
+6791,official,MacBERT_repair vs MacBERT_direct,mid,512,0.0,0,0,0.0,0.0,,,10.7421875,60,5,7.95306502596523,13.908627834695519
+6791,official,MacBERT_repair vs MacBERT_direct,high,4885,0.0,0,0,0.0,0.0,,,1.2487205731832152,82,21,0.8518763980740646,1.661879359868691

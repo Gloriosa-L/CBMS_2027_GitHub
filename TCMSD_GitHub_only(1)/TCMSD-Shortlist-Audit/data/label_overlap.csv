@@ -1,0 +1,9 @@
+method,state,n,zero,positive,half,median,shared_only_positive
+historical_svc,displaced,159,5,154,54,0.3333333333333333,143
+historical_svc,recovered,31,2,29,8,0.3333333333333333,24
+bge,displaced,27,2,25,6,0.3333333333333333,24
+bge,recovered,105,5,100,23,0.3333333333333333,97
+zybert,displaced,22,3,19,4,0.14285714285714285,18
+zybert,recovered,147,8,139,28,0.3333333333333333,132
+macbert,displaced,26,1,25,6,0.3333333333333333,25
+macbert,recovered,167,11,156,38,0.3333333333333333,148
